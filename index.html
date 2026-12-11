@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellardi Projetos | Desenho técnico e regularização de imóveis</title>
+<meta name="claude:search" content="Site de uma página da Bellardi Projetos, de Divinópolis-MG, que faz desenho técnico para escritórios e construtoras: projeto de incêndio e AVCB, acessibilidade, as built, regularização e vistoria. Tem oferta de análise grátis em 24h, faixas de preço, passo a passo e botão de WhatsApp. Visual azul-marinho e dourado, feito para celular.">
+<meta name="description" content="Projeto de incêndio (AVCB), acessibilidade, as built e regularização para escritórios e construtoras. Entrega em 2 a 3 dias úteis, no carimbo do cliente. Divinópolis – MG.">
+<style>
+:root{--navy:#0b2447;--navy2:#13335f;--gold:#c9a227;--gold2:#e2bd4b;--bg:#f6f4ee;--ink:#14213d;--mut:#5b6678;--line:#e3dfd2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:800;letter-spacing:.18em;font-size:1.05rem}
+.logo span{color:var(--gold2);font-weight:600;letter-spacing:.08em;font-size:.72rem;margin-left:8px;opacity:.9}
+.btn{display:inline-block;background:var(--gold);color:#1a1a1a;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:10px;font-size:1rem;border:0;cursor:pointer}
+.btn:hover{background:var(--gold2)}
+.btn.sm{padding:8px 14px;font-size:.88rem}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:64px 0 72px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:36px 36px}
+.hero .wrap{position:relative}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold2);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:20px}
+h1{font-size:clamp(1.9rem,5.2vw,3.1rem);line-height:1.15;max-width:760px;font-weight:800}
+h1 em{font-style:normal;color:var(--gold2)}
+.hero p{max-width:620px;margin:18px 0 28px;font-size:1.1rem;color:#d5deee}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.chips span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:7px 14px;border-radius:8px;font-size:.88rem;color:#e6ecf7}
+section{padding:60px 0}
+h2{font-size:clamp(1.5rem,3.6vw,2.1rem);color:var(--navy);line-height:1.2;margin-bottom:10px}
+.lead{color:var(--mut);max-width:640px;margin-bottom:32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{color:var(--navy);font-size:1.08rem;margin-bottom:6px}
+.card p{color:var(--mut);font-size:.95rem}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--navy);color:var(--gold2);display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+.offer{background:var(--navy);color:#fff;border-radius:18px;padding:36px 28px;display:grid;gap:18px;border-left:6px solid var(--gold)}
+.offer h2{color:#fff}
+.offer p{color:#d5deee;max-width:640px}
+.steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 22px 22px 66px;position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1a1a;font-weight:800;display:grid;place-items:center}
+.step b{color:var(--navy);display:block;margin-bottom:4px}
+.step span{color:var(--mut);font-size:.93rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);font-size:.97rem}
+th{background:var(--navy);color:#fff;font-weight:600;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+td:last-child{font-weight:700;color:var(--navy);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.note{color:var(--mut);font-size:.9rem;margin-top:14px}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:22px}
+ul.ck{list-style:none}
+ul.ck li{padding-left:26px;position:relative;margin:7px 0;font-size:.95rem}
+ul.ck li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+ul.ck.no li:before{content:"–";color:var(--mut)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p{margin-top:10px;color:var(--mut);font-size:.95rem}
+.cta{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:64px 0}
+.cta h2{color:#fff}
+.cta p{color:#d5deee;max-width:540px;margin:10px auto 26px}
+footer{background:#071832;color:#9fb0cc;padding:30px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.wa{position:fixed;right:16px;bottom:16px;z-index:20;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:13px 18px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:.95rem}
+@media(max-width:560px){td:last-child{white-space:normal}th,td{padding:12px}header .btn{display:none}}
+</style>
+<link rel="canonical" href="https://bellardi.com.br/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Bellardi Projetos | AVCB, acessibilidade e as built em 2 a 3 dias">
+<meta property="og:description" content="Mande a planta e em 24h receba, sem custo, a lista do que o Bombeiro vai exigir. Divinópolis – MG.">
+<meta property="og:url" content="https://bellardi.com.br/">
+<meta name="theme-color" content="#0b2447">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2447'/%3E%3Ctext x='32' y='44' font-size='38' font-weight='800' text-anchor='middle' fill='%23e2bd4b' font-family='sans-serif'%3EB%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Bellardi Projetos","url":"https://bellardi.com.br/","description":"Desenho técnico para escritórios e construtoras: projeto de incêndio (AVCB), acessibilidade, as built, regularização e vistoria.","telephone":"+55-37-99197-2904","areaServed":["Divinópolis","Minas Gerais"],"address":{"@type":"PostalAddress","addressLocality":"Divinópolis","addressRegion":"MG","addressCountry":"BR"},"priceRange":"R$ 150 a R$ 600 por prancha ou R$ 5 a 8 por m²"}</script>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">BELLARDI<span>PROJETOS</span></div><a class="btn sm" href="https://wa.me/5537991972904?text=Oi%2C%20vim%20pelo%20site%20da%20Bellardi.%20Quero%20a%20lista%20do%20que%20o%20Bombeiro%20vai%20exigir." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></header>
+
+<div class="hero"><div class="wrap">
+<span class="tag">Divinópolis – MG · Desenho técnico</span>
+<h1>Seu projeto liberado mais rápido. <em>Em 2 a 3 dias úteis.</em></h1>
+<p>Desenhamos para escritórios de engenharia e arquitetura e para construtoras: projeto de incêndio (AVCB), acessibilidade, as built e regularização, no carimbo do seu cliente.</p>
+<div class="row"><a class="btn" href="https://wa.me/5537991972904?text=Oi%2C%20vim%20pelo%20site%20da%20Bellardi.%20Quero%20a%20lista%20do%20que%20o%20Bombeiro%20vai%20exigir." target="_blank" rel="noopener">Quero a análise grátis</a><a class="btn ghost" href="#precos">Ver preços</a></div>
+<div class="chips"><span>Entrega em 2–3 dias úteis</span><span>1 rodada de ajuste inclusa</span><span>Pix: 50% no aceite, 50% na entrega</span></div>
+</div></div>
+
+<section><div class="wrap">
+<div class="offer">
+<h2>Me manda a planta. Em 24h você recebe, sem custo, a lista do que o Bombeiro vai exigir.</h2>
+<p>Sem compromisso. Você descobre o que falta antes de protocolar e decide se quer que a gente desenhe. Se quiser, já saímos com proposta e prazo.</p>
+<div><a class="btn" href="https://wa.me/5537991972904?text=Oi%2C%20vou%20te%20mandar%20a%20planta%20para%20a%20lista%20do%20que%20o%20Bombeiro%20vai%20exigir." target="_blank" rel="noopener">Mandar a planta pelo WhatsApp</a></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>O que a gente faz</h2>
+<p class="lead">Desenho técnico para destravar a liberação. Você segue com o cliente e com a responsabilidade técnica; a gente entrega as pranchas prontas.</p>
+<div class="grid">
+<div class="card"><div class="ico">🔥</div><h3>Projeto de incêndio e AVCB</h3><p>Prancha de prevenção e combate a incêndio conforme o que o Bombeiro pede para o seu imóvel.</p></div>
+<div class="card"><div class="ico">♿</div><h3>Acessibilidade</h3><p>Pranchas de acessibilidade para aprovação e liberação, no padrão exigido.</p></div>
+<div class="card"><div class="ico">📐</div><h3>As built</h3><p>Levantamento do que existe hoje, desenhado fiel à obra, em DWG e PDF.</p></div>
+<div class="card"><div class="ico">📑</div><h3>Regularização</h3><p>Croqui, memorial e peças para regularizar imóvel, analisados caso a caso.</p></div>
+<div class="card"><div class="ico">📋</div><h3>Vistoria e laudo</h3><p>Vistoria de locação com registro fotográfico organizado. Laudos técnicos orçados à parte.</p></div>
+</div>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<h2>Como funciona</h2>
+<p class="lead">Três passos, tudo pelo WhatsApp.</p>
+<div class="steps">
+<div class="step"><b>Manda a planta</b><span>PDF, foto ou DWG. Se faltar medida, a gente avisa.</span></div>
+<div class="step"><b>Recebe a lista em 24h</b><span>O que o Bombeiro vai exigir, sem custo. Se fizer sentido, vai junto a proposta.</span></div>
+<div class="step"><b>Aprova e recebe em 2–3 dias</b><span>50% no aceite, 50% na entrega, por Pix. Arquivos no carimbo do seu cliente.</span></div>
+</div>
+</div></section>
+
+<section id="precos"><div class="wrap">
+<h2>Preços claros</h2>
+<p class="lead">Faixas de referência. O valor final sai pela área e pelo serviço, numa proposta numerada e com validade.</p>
+<table>
+<tr><th>Serviço</th><th>Valor</th></tr>
+<tr><td>Projeto legal (por m², mínimo R$ 450)</td><td>R$ 6 a 8 /m²</td></tr>
+<tr><td>As built (por m²)</td><td>R$ 5 a 8 /m²</td></tr>
+<tr><td>Prancha AVCB ou acessibilidade</td><td>R$ 350 a 600</td></tr>
+<tr><td>Vistoria de locação (sem ART)</td><td>R$ 150</td></tr>
+<tr><td>Regularização, croqui e memorial</td><td>Sob consulta</td></tr>
+</table>
+<div class="two">
+<div class="card"><h3>Está incluído</h3><ul class="ck"><li>Prazo de 2 a 3 dias úteis</li><li>1 rodada de ajuste</li><li>Entrega em PDF e DWG, no carimbo do cliente</li><li>Proposta numerada, com validade</li></ul></div>
+<div class="card"><h3>Não está incluído</h3><ul class="ck no"><li>Topografia com ART</li><li>Taxas da prefeitura e de órgãos</li><li>Visitas extras</li></ul></div>
+</div>
+<p class="note">Agenda de dezembro: atendemos até 6 imóveis. Medidas que faltarem ficam marcadas "A CONFERIR" na proposta.</p>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+<h2>Perguntas frequentes</h2><p class="lead"></p>
+<details><summary>Para quem a Bellardi trabalha?</summary><p>Escritórios de engenharia e arquitetura e construtoras que precisam de desenho técnico rápido para liberar obra ou imóvel.</p></details>
+<details><summary>Vocês assinam o projeto?</summary><p>A gente entrega o desenho. Quando o serviço exige responsável técnico, ele é feito por engenheiro(a) parceiro(a) habilitado(a) no CREA-MG, combinado na proposta.</p></details>
+<details><summary>A análise grátis tem pegadinha?</summary><p>Não. Você manda a planta e recebe a lista do que o Bombeiro vai exigir. Contratar o desenho é decisão sua.</p></details>
+<details><summary>Como pago?</summary><p>Por Pix: 50% no aceite e 50% na entrega dos arquivos.</p></details>
+<details><summary>Atendem fora de Divinópolis?</summary><p>O desenho é feito à distância, então enviamos para qualquer cidade. Visitas presenciais são combinadas na proposta.</p></details>
+</div></section>
+
+<div class="cta"><div class="wrap">
+<h2>Tem uma obra na fila?</h2>
+<p>Manda a planta agora e amanhã você já sabe o que falta.</p>
+<a class="btn" href="https://wa.me/5537991972904?text=Oi%2C%20vim%20pelo%20site%20da%20Bellardi.%20Tenho%20uma%20planta%20para%20analisar." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></div>
+
+<footer><div class="wrap"><div><b style="color:#fff;letter-spacing:.15em">BELLARDI</b> Projetos · Desenho técnico e regularização de imóveis</div><div>Divinópolis – MG · WhatsApp (37) 99197-2904 · @jvbellardi</div></div></footer>
+<a class="wa" href="https://wa.me/5537991972904?text=Oi%2C%20vim%20pelo%20site%20da%20Bellardi." target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
